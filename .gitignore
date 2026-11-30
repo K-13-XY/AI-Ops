@@ -1,0 +1,35 @@
+# ==== 构建产物（target 内已编译进配置，务必忽略）====
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# ==== IDE ====
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# ==== 本地密钥 / 环境配置（绝不提交）====
+application-local.yaml
+application-local.yml
+application-dev.yaml
+application-prod.yaml
+.env
+.env.*
+!.env.example
+*.local
+secrets/
+config/*.key
+
+# ==== 日志与临时文件 ====
+*.log
+logs/
+*.tmp
+.DS_Store
+Thumbs.db
